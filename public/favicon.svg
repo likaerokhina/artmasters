@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ArtMasters">
+  <rect
+    x="3"
+    y="5"
+    width="24"
+    height="24"
+    rx="6"
+    fill="none"
+    stroke="#d95c74"
+    stroke-width="5"
+    transform="rotate(-20 15 17)"
+  />
+  <rect
+    x="10.5"
+    y="12.5"
+    width="9"
+    height="9"
+    rx="2.5"
+    fill="#5147d8"
+    transform="rotate(-20 15 17)"
+  />
+</svg>
