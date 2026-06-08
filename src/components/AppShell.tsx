@@ -24,7 +24,7 @@ import { navItems } from '../data';
 export function AppShell({ children }: PropsWithChildren) {
   const [opened, { toggle, close }] = useDisclosure(false);
   const [expanded, { toggle: toggleExpanded }] = useDisclosure(false);
-  const [resumeModalOpened, { open: openResumeModal, close: closeResumeModal }] =
+  const [resumeModalOpened, { close: closeResumeModal }] =
     useDisclosure(false);
   const location = useLocation();
 
@@ -118,9 +118,6 @@ export function AppShell({ children }: PropsWithChildren) {
           </Group>
 
           <div className="topbar__right">
-            <Button className="topbar__primary" onClick={openResumeModal}>
-              Обновить резюме
-            </Button>
             <Tooltip label="Графический дизайнер" position="bottom">
               <button type="button" className="topbar__profile" aria-label="Профиль: Илья Федотов">
                 <Avatar
